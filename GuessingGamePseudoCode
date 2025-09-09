@@ -1,0 +1,26 @@
+//Guessing Game
+
+// int randomNum 
+// int userNum
+// int guesses
+// int guessesLeft = 7
+// char yesOrNo;
+// bool replay = true;
+
+// start do-while loop
+
+// generate a random number from 1 - 100 and set randomNum to that number 
+// start a for loop (guesses = 0; guesses < 7; guesses++)
+// cout to the user "Enter a random number from 1-100 ( Guesses Left: " << guessesLeft << " ): "
+// get the userInput and set userNum equal to it
+
+// if (randomNum = userNum) end loop 
+// else display "Incorrect try again" and guessesLeft--   
+// end of loop 
+
+// After loop if (randomNum = userNum) display victory message
+// Else display losing message
+// Ask user if they want to play again and get user input for yesOrNo
+// If (yesOrNo == n or N) set replay to false
+// while (yesOrNo true)
+// end of loop 
