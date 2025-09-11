@@ -1,0 +1,111 @@
+--[[
+print ("Hello, World!")
+print("Wahoo!")
+varOne = 5
+varTwo = 7
+total = varOne * varTwo
+print ("The multiplied total: " .. total)
+
+
+--io.write("Howdy")
+--This is a comment
+
+io.write("What is your name? \n")
+name = io.read()
+print("Hello, " .. name .. " nice to meet you! \n")
+
+--Ask the user for their age, then print how old they'll be in 20 years
+io.write("What is your age? \n")
+age = tonumber(io.read())
+futureAge = age + 20
+io.write("You will be " .. futureAge .. " in 20 years! \n")
+
+--if they are older than 18 print they are an adult, else print they are a child
+if age >= 18 then
+  print("You are an adult \n")
+else
+  print("You are a kid \n")
+end
+
+--While user age is < 100 print their age and add 10 to the age
+while age < 100 do
+print(age)
+age = age + 10
+end
+
+
+bob = 9
+if bob < 10 then
+  print("Bob is less than 10 \n")
+end
+
+repeat
+  print("Aaaaaaaaa")
+  bob = bob + 1
+until bob > 12
+
+for x = 1, 10 do
+  print(x)
+end
+
+print("\n")
+
+mylist = {2, 7, 8, 12}
+for x = 1, #mylist do
+  print(mylist[x])
+end
+
+print("\n")
+
+mystrings = {"Dog", "Cat", "Bird"}
+for index, value in ipairs(mystrings) do 
+  print(value)
+end
+
+print("\n")
+
+--make a for loop that counts from 25 to 100 in incredments of 5 
+for x = 25, 100, 5 do
+  print(x)
+end
+
+print("\n")
+
+person = {name = "bob", age = "21", hobby = "Tennis"}
+print (person.name)
+
+--Ask the user for their name, age, and favorite hobby
+--Then put the info in a list then print out everything in the list using a for loop
+
+io.write("What is your name?\n")
+newName = io.read()
+io.write("What is your age?\n")
+newAge = io.read()
+io.write("What is your hobby?\n")
+newHobby = io.read()
+
+person2 = {name = newName, age = newAge, hobby = newHobby}
+
+for index, value in pairs(person2) do
+  print(value)
+end
+--]]
+
+function doSomething(x, y)
+  print("Hello")
+  return x + y
+end
+
+print(doSomething(5 ,3))
+
+--ask the user to type two numbers, then send those numbers to a function to multiply them 
+--then print
+
+io.write("Enter two numbers\n")
+numOne = io.read()
+numTwo = io.read()
+
+function multiply(x, y)
+  return x * y
+end
+print(multiply(numOne, numTwo))
